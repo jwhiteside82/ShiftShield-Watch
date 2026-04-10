@@ -1,0 +1,268 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01926559FC6707F79E76CEF2 /* RecentNotesSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB46446AFE493F5AB7E9B855 /* RecentNotesSection.swift */; };
+		0548FC584C0DDBA7D1F1F124 /* SafetyScoreCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 269F66F4734F31DAAF5EA4E0 /* SafetyScoreCard.swift */; };
+		292EC3EFD4CC5D7D977B97CC /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA5EA1C464450527091824A1 /* SettingsView.swift */; };
+		605FFE822ADE1593A8677434 /* ShiftShieldApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 942BAE1964CBDA933D86A7B3 /* ShiftShieldApp.swift */; };
+		78E3C9FD390D186D6D0DA9E0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C931585B21C8F1DC9D523944 /* Assets.xcassets */; };
+		B2E4509D132031938AC572FD /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD526A990C951966E8B8B971 /* AppColors.swift */; };
+		C645C13515637762C37DA3B3 /* RecordButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = BED1B02174AF20416BA3C96B /* RecordButton.swift */; };
+		EA671D1F57C910138206BFC5 /* SafetyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E17B134A2E02E628A5C6467 /* SafetyView.swift */; };
+		EDDB2495C800E5F0105388AC /* ShiftModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6C4E0285ECDE2CC0F363D72 /* ShiftModels.swift */; };
+		F17A0729484F3ED3FBFCB239 /* ShiftStatusHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06B604FB0881277EE786BA79 /* ShiftStatusHeader.swift */; };
+		F7D36403875AB0D4EDB67CF3 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBB6A2C8B5E202723AB540ED /* HomeView.swift */; };
+		F8E43FB3C1660E1853A4DAA3 /* VoiceNotesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7F35F68E78BF767DA1FCAD6 /* VoiceNotesView.swift */; };
+		FF63E895D078BFD0851EF0C5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53B3D859B71A3ABCDBE25DA3 /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		06B604FB0881277EE786BA79 /* ShiftStatusHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShiftStatusHeader.swift; sourceTree = "<group>"; };
+		269F66F4734F31DAAF5EA4E0 /* SafetyScoreCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyScoreCard.swift; sourceTree = "<group>"; };
+		3E17B134A2E02E628A5C6467 /* SafetyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyView.swift; sourceTree = "<group>"; };
+		53B3D859B71A3ABCDBE25DA3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		80392503B24FDEC6EA2936B2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		942BAE1964CBDA933D86A7B3 /* ShiftShieldApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShiftShieldApp.swift; sourceTree = "<group>"; };
+		AD526A990C951966E8B8B971 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		B9334E260EE84FB63AD4A8BD /* build-core.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "build-core.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BA5EA1C464450527091824A1 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BB46446AFE493F5AB7E9B855 /* RecentNotesSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentNotesSection.swift; sourceTree = "<group>"; };
+		BBB6A2C8B5E202723AB540ED /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		BED1B02174AF20416BA3C96B /* RecordButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordButton.swift; sourceTree = "<group>"; };
+		C931585B21C8F1DC9D523944 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E6C4E0285ECDE2CC0F363D72 /* ShiftModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShiftModels.swift; sourceTree = "<group>"; };
+		F7F35F68E78BF767DA1FCAD6 /* VoiceNotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceNotesView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0361CC50CB83802604CA56C1 = {
+			isa = PBXGroup;
+			children = (
+				F7B6D6507E28BBF028148579 /* build-core */,
+				13CC9BDB3894FCDF2E8F45D7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		13CC9BDB3894FCDF2E8F45D7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B9334E260EE84FB63AD4A8BD /* build-core.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1479BF4BEF072518AF04C5B0 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				AD526A990C951966E8B8B971 /* AppColors.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		5E97F7C1C59D44293A1D8F9F /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				BBB6A2C8B5E202723AB540ED /* HomeView.swift */,
+				BB46446AFE493F5AB7E9B855 /* RecentNotesSection.swift */,
+				BED1B02174AF20416BA3C96B /* RecordButton.swift */,
+				269F66F4734F31DAAF5EA4E0 /* SafetyScoreCard.swift */,
+				06B604FB0881277EE786BA79 /* ShiftStatusHeader.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		68A5D56243A5429A7910166B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E6C4E0285ECDE2CC0F363D72 /* ShiftModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		97B6BE0CD4EBFA17AF013993 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3E17B134A2E02E628A5C6467 /* SafetyView.swift */,
+				BA5EA1C464450527091824A1 /* SettingsView.swift */,
+				F7F35F68E78BF767DA1FCAD6 /* VoiceNotesView.swift */,
+				5E97F7C1C59D44293A1D8F9F /* Home */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F7B6D6507E28BBF028148579 /* build-core */ = {
+			isa = PBXGroup;
+			children = (
+				C931585B21C8F1DC9D523944 /* Assets.xcassets */,
+				53B3D859B71A3ABCDBE25DA3 /* ContentView.swift */,
+				80392503B24FDEC6EA2936B2 /* Info.plist */,
+				942BAE1964CBDA933D86A7B3 /* ShiftShieldApp.swift */,
+				68A5D56243A5429A7910166B /* Models */,
+				1479BF4BEF072518AF04C5B0 /* Theme */,
+				97B6BE0CD4EBFA17AF013993 /* Views */,
+			);
+			path = "build-core";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		09E5ABB321249EC79ECA40DB /* build-core */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8D4EF29CCEF230D70224BE6D /* Build configuration list for PBXNativeTarget "build-core" */;
+			buildPhases = (
+				F24A4D2472DBF3DAE0A522E5 /* Sources */,
+				9AAD06BBB01320CA8EB77A15 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "build-core";
+			packageProductDependencies = (
+			);
+			productName = "build-core";
+			productReference = B9334E260EE84FB63AD4A8BD /* build-core.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A7659DFDD95495385F769170 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 5AA2AF0A53AAD564399644C7 /* Build configuration list for PBXProject "build-core" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0361CC50CB83802604CA56C1;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				09E5ABB321249EC79ECA40DB /* build-core */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9AAD06BBB01320CA8EB77A15 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				78E3C9FD390D186D6D0DA9E0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F24A4D2472DBF3DAE0A522E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B2E4509D132031938AC572FD /* AppColors.swift in Sources */,
+				FF63E895D078BFD0851EF0C5 /* ContentView.swift in Sources */,
+				F7D36403875AB0D4EDB67CF3 /* HomeView.swift in Sources */,
+				01926559FC6707F79E76CEF2 /* RecentNotesSection.swift in Sources */,
+				C645C13515637762C37DA3B3 /* RecordButton.swift in Sources */,
+				0548FC584C0DDBA7D1F1F124 /* SafetyScoreCard.swift in Sources */,
+				EA671D1F57C910138206BFC5 /* SafetyView.swift in Sources */,
+				292EC3EFD4CC5D7D977B97CC /* SettingsView.swift in Sources */,
+				EDDB2495C800E5F0105388AC /* ShiftModels.swift in Sources */,
+				605FFE822ADE1593A8677434 /* ShiftShieldApp.swift in Sources */,
+				F17A0729484F3ED3FBFCB239 /* ShiftStatusHeader.swift in Sources */,
+				F8E43FB3C1660E1853A4DAA3 /* VoiceNotesView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4CE961CBC1331D7A631A1E66 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.buildcore;
+				PRODUCT_NAME = "build-core";
+				SDKROOT = watchos;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		61773484A2A27E85B2169E27 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = "build-core/Info.plist";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		743BBF3C73ADF114A4F7665B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = "build-core/Info.plist";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		86E0F1BEB9DF6677A19C3022 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.buildcore;
+				PRODUCT_NAME = "build-core";
+				SDKROOT = watchos;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5AA2AF0A53AAD564399644C7 /* Build configuration list for PBXProject "build-core" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CE961CBC1331D7A631A1E66 /* Debug */,
+				86E0F1BEB9DF6677A19C3022 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8D4EF29CCEF230D70224BE6D /* Build configuration list for PBXNativeTarget "build-core" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				61773484A2A27E85B2169E27 /* Debug */,
+				743BBF3C73ADF114A4F7665B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A7659DFDD95495385F769170 /* Project object */;
+}
