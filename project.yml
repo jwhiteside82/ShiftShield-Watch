@@ -22,6 +22,14 @@ targets:
     deploymentTarget: '10.0'
     sources:
       - path: build-core
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.buildcore
+    entitlements:
+      path: build-core/ShiftShield.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.example.buildcore
     info:
       path: build-core/Info.plist
       properties:
@@ -42,11 +50,45 @@ targets:
           - UIInterfaceOrientationPortrait
           - UIInterfaceOrientationPortraitUpsideDown
 
+  build-core-complications:
+    type: app-extension
+    platform: watchOS
+    deploymentTarget: '10.0'
+    sources:
+      - path: build-core-complications
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.buildcore.complications
+        PRODUCT_NAME: build-core-complications
+        SWIFT_VERSION: 5.0
+        MARKETING_VERSION: 1.0
+        CURRENT_PROJECT_VERSION: 1
+    entitlements:
+      path: build-core-complications/Complications.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.example.buildcore
+    info:
+      path: build-core-complications/Info.plist
+      properties:
+        CFBundleDevelopmentRegion: $(DEVELOPMENT_LANGUAGE)
+        CFBundleDisplayName: ShiftShield Readiness
+        CFBundleExecutable: $(EXECUTABLE_NAME)
+        CFBundleIdentifier: $(PRODUCT_BUNDLE_IDENTIFIER)
+        CFBundleInfoDictionaryVersion: 6.0
+        CFBundleName: $(PRODUCT_NAME)
+        CFBundlePackageType: $(PRODUCT_BUNDLE_PACKAGE_TYPE)
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+
 schemes:
   build-core:
     build:
       targets:
         build-core: all
+        build-core-complications: all
     run:
       config: Debug
     archive:

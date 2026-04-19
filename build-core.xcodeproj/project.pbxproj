@@ -12,6 +12,7 @@
 		292EC3EFD4CC5D7D977B97CC /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA5EA1C464450527091824A1 /* SettingsView.swift */; };
 		605FFE822ADE1593A8677434 /* ShiftShieldApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 942BAE1964CBDA933D86A7B3 /* ShiftShieldApp.swift */; };
 		78E3C9FD390D186D6D0DA9E0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C931585B21C8F1DC9D523944 /* Assets.xcassets */; };
+		82A0EC703DE18243328F5561 /* ReadinessComplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08D08A101DE2FB84F865FDDD /* ReadinessComplication.swift */; };
 		B2E4509D132031938AC572FD /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD526A990C951966E8B8B971 /* AppColors.swift */; };
 		C645C13515637762C37DA3B3 /* RecordButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = BED1B02174AF20416BA3C96B /* RecordButton.swift */; };
 		EA671D1F57C910138206BFC5 /* SafetyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E17B134A2E02E628A5C6467 /* SafetyView.swift */; };
@@ -24,18 +25,23 @@
 
 /* Begin PBXFileReference section */
 		06B604FB0881277EE786BA79 /* ShiftStatusHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShiftStatusHeader.swift; sourceTree = "<group>"; };
+		08D08A101DE2FB84F865FDDD /* ReadinessComplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadinessComplication.swift; sourceTree = "<group>"; };
+		1610983799D2A9C4474CA164 /* Complications.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Complications.entitlements; sourceTree = "<group>"; };
+		2279B04053CACC02A5FBCD1F /* build-core-complications.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "build-core-complications.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
 		269F66F4734F31DAAF5EA4E0 /* SafetyScoreCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyScoreCard.swift; sourceTree = "<group>"; };
 		3E17B134A2E02E628A5C6467 /* SafetyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyView.swift; sourceTree = "<group>"; };
 		53B3D859B71A3ABCDBE25DA3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		80392503B24FDEC6EA2936B2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		942BAE1964CBDA933D86A7B3 /* ShiftShieldApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShiftShieldApp.swift; sourceTree = "<group>"; };
 		AD526A990C951966E8B8B971 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		AED954ED437DF15C5A9279D4 /* ShiftShield.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ShiftShield.entitlements; sourceTree = "<group>"; };
 		B9334E260EE84FB63AD4A8BD /* build-core.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "build-core.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		BA5EA1C464450527091824A1 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		BB46446AFE493F5AB7E9B855 /* RecentNotesSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentNotesSection.swift; sourceTree = "<group>"; };
 		BBB6A2C8B5E202723AB540ED /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		BED1B02174AF20416BA3C96B /* RecordButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordButton.swift; sourceTree = "<group>"; };
 		C931585B21C8F1DC9D523944 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DEEC9EC017EA6B71A267F7E6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		E6C4E0285ECDE2CC0F363D72 /* ShiftModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShiftModels.swift; sourceTree = "<group>"; };
 		F7F35F68E78BF767DA1FCAD6 /* VoiceNotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceNotesView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -45,6 +51,7 @@
 			isa = PBXGroup;
 			children = (
 				F7B6D6507E28BBF028148579 /* build-core */,
+				3AF945B953C9181BB562C5C4 /* build-core-complications */,
 				13CC9BDB3894FCDF2E8F45D7 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -52,6 +59,7 @@
 		13CC9BDB3894FCDF2E8F45D7 /* Products */ = {
 			isa = PBXGroup;
 			children = (
+				2279B04053CACC02A5FBCD1F /* build-core-complications.appex */,
 				B9334E260EE84FB63AD4A8BD /* build-core.app */,
 			);
 			name = Products;
@@ -63,6 +71,16 @@
 				AD526A990C951966E8B8B971 /* AppColors.swift */,
 			);
 			path = Theme;
+			sourceTree = "<group>";
+		};
+		3AF945B953C9181BB562C5C4 /* build-core-complications */ = {
+			isa = PBXGroup;
+			children = (
+				1610983799D2A9C4474CA164 /* Complications.entitlements */,
+				DEEC9EC017EA6B71A267F7E6 /* Info.plist */,
+				08D08A101DE2FB84F865FDDD /* ReadinessComplication.swift */,
+			);
+			path = "build-core-complications";
 			sourceTree = "<group>";
 		};
 		5E97F7C1C59D44293A1D8F9F /* Home */ = {
@@ -102,6 +120,7 @@
 				C931585B21C8F1DC9D523944 /* Assets.xcassets */,
 				53B3D859B71A3ABCDBE25DA3 /* ContentView.swift */,
 				80392503B24FDEC6EA2936B2 /* Info.plist */,
+				AED954ED437DF15C5A9279D4 /* ShiftShield.entitlements */,
 				942BAE1964CBDA933D86A7B3 /* ShiftShieldApp.swift */,
 				68A5D56243A5429A7910166B /* Models */,
 				1479BF4BEF072518AF04C5B0 /* Theme */,
@@ -131,6 +150,23 @@
 			productReference = B9334E260EE84FB63AD4A8BD /* build-core.app */;
 			productType = "com.apple.product-type.application";
 		};
+		E6C5FA3BA52C9A109D3F37E0 /* build-core-complications */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B6212F2B6B74E3FA70D19E4F /* Build configuration list for PBXNativeTarget "build-core-complications" */;
+			buildPhases = (
+				F7BF8FCB001974062EC0A819 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "build-core-complications";
+			packageProductDependencies = (
+			);
+			productName = "build-core-complications";
+			productReference = 2279B04053CACC02A5FBCD1F /* build-core-complications.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -155,6 +191,7 @@
 			projectRoot = "";
 			targets = (
 				09E5ABB321249EC79ECA40DB /* build-core */,
+				E6C5FA3BA52C9A109D3F37E0 /* build-core-complications */,
 			);
 		};
 /* End PBXProject section */
@@ -190,9 +227,31 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F7BF8FCB001974062EC0A819 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				82A0EC703DE18243328F5561 /* ReadinessComplication.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
+		0B4559263297D676AFC59E93 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "build-core-complications/Complications.entitlements";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = "build-core-complications/Info.plist";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.buildcore.complications;
+				PRODUCT_NAME = "build-core-complications";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
 		4CE961CBC1331D7A631A1E66 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -212,7 +271,9 @@
 		61773484A2A27E85B2169E27 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "build-core/ShiftShield.entitlements";
 				INFOPLIST_FILE = "build-core/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.buildcore;
 				WATCHOS_DEPLOYMENT_TARGET = 10.0;
 			};
 			name = Debug;
@@ -220,7 +281,9 @@
 		743BBF3C73ADF114A4F7665B /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "build-core/ShiftShield.entitlements";
 				INFOPLIST_FILE = "build-core/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.buildcore;
 				WATCHOS_DEPLOYMENT_TARGET = 10.0;
 			};
 			name = Release;
@@ -241,6 +304,20 @@
 			};
 			name = Release;
 		};
+		975EFA12E3EBCEFA1AE03456 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "build-core-complications/Complications.entitlements";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = "build-core-complications/Info.plist";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.buildcore.complications;
+				PRODUCT_NAME = "build-core-complications";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -258,6 +335,15 @@
 			buildConfigurations = (
 				61773484A2A27E85B2169E27 /* Debug */,
 				743BBF3C73ADF114A4F7665B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B6212F2B6B74E3FA70D19E4F /* Build configuration list for PBXNativeTarget "build-core-complications" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				975EFA12E3EBCEFA1AE03456 /* Debug */,
+				0B4559263297D676AFC59E93 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

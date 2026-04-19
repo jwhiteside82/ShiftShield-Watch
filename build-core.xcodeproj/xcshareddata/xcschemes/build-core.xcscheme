@@ -21,6 +21,20 @@
                ReferencedContainer = "container:build-core.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "E6C5FA3BA52C9A109D3F37E0"
+               BuildableName = "build-core-complications.appex"
+               BlueprintName = "build-core-complications"
+               ReferencedContainer = "container:build-core.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
       </BuildActionEntries>
    </BuildAction>
    <TestAction

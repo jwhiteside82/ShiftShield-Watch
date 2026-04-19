@@ -1,4 +1,5 @@
 import SwiftUI
+import WidgetKit
 
 struct SafetyScoreCard: View {
     let score: Int
@@ -11,6 +12,7 @@ struct SafetyScoreCard: View {
 
     var body: some View {
         HStack {
+            let _ = Self.publishScore(score)
             VStack(alignment: .leading, spacing: 2) {
                 Text("Safety Score")
                     .font(.system(size: 10))
@@ -40,5 +42,14 @@ struct SafetyScoreCard: View {
                 .foregroundStyle(scoreColor)
         }
         .frame(width: 36, height: 36)
+    }
+
+    @discardableResult
+    static func publishScore(_ score: Int) -> Bool {
+        let defaults = UserDefaults(suiteName: "group.com.example.buildcore")
+        defaults?.set(score, forKey: "readinessScore")
+        defaults?.synchronize()
+        WidgetCenter.shared.reloadAllTimelines()
+        return true
     }
 }
