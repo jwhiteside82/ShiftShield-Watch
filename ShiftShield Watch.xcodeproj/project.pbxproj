@@ -1,0 +1,352 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2122264A90EEC62309EAC212 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 43CDE811BC89F9F02A7CD738 /* Assets.xcassets */; };
+		4937263E0A4AB8E973901DCC /* RecentNotesSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AF74BA4319247ACE4957BF5 /* RecentNotesSection.swift */; };
+		53E6082147043A403390F077 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9364162DA6BC7D6670A8BD68 /* SettingsView.swift */; };
+		597F5D811F107BA15D289302 /* ShiftShieldApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C42606A443BBD102176C2219 /* ShiftShieldApp.swift */; };
+		5C1C3CCB34E678936CD83ABD /* SafetyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 537A162A7EB7D7A88B6A17C5 /* SafetyView.swift */; };
+		6F8CCEDD79F1A201B5AA3A25 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE647EC97B30451A9055A377 /* HomeView.swift */; };
+		8C467D0A549C9F6E6AEFC986 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FD427806BE61BD38F008C1D /* ContentView.swift */; };
+		9A8F0F97A8C09C377966EAA8 /* ShiftModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B63E9F5091F52991FD66D0A5 /* ShiftModels.swift */; };
+		9AC0884181EF6A109CA7545E /* VoiceNotesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DF533D3236C2215409D370D /* VoiceNotesView.swift */; };
+		9FD685CBF8BAFCA151C08E8D /* ShiftStatusHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8D6AEC2959F6249FDE9465C /* ShiftStatusHeader.swift */; };
+		AAF8302CF951AE41BFEC4A05 /* SafetyScoreCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 537F8ED161F4E85A0371B236 /* SafetyScoreCard.swift */; };
+		B0BD71D9C842A311B4B27D96 /* ReadinessComplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = 369880736BD2A9B9A46D8041 /* ReadinessComplication.swift */; };
+		BE1DFEA7F71E48377BBECE61 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 829DABCD14A119CD86B3461A /* AppColors.swift */; };
+		DBD54748D707723753E3C8E1 /* RecordButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90A1682AC880E774175EE892 /* RecordButton.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		12C31DE2A64590B5C34CFC6C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		1F4B50310A706B44BBCB63B6 /* ShiftShield Watch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ShiftShield Watch.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2AF74BA4319247ACE4957BF5 /* RecentNotesSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentNotesSection.swift; sourceTree = "<group>"; };
+		369880736BD2A9B9A46D8041 /* ReadinessComplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadinessComplication.swift; sourceTree = "<group>"; };
+		3DF533D3236C2215409D370D /* VoiceNotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceNotesView.swift; sourceTree = "<group>"; };
+		43CDE811BC89F9F02A7CD738 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		537A162A7EB7D7A88B6A17C5 /* SafetyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyView.swift; sourceTree = "<group>"; };
+		537F8ED161F4E85A0371B236 /* SafetyScoreCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyScoreCard.swift; sourceTree = "<group>"; };
+		5FD427806BE61BD38F008C1D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		7818EBB23C4FD314CA70CFB4 /* ShiftShield.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ShiftShield.entitlements; sourceTree = "<group>"; };
+		829DABCD14A119CD86B3461A /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		90A1682AC880E774175EE892 /* RecordButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordButton.swift; sourceTree = "<group>"; };
+		9364162DA6BC7D6670A8BD68 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A093B57E320A2FA9AF37CA9D /* Complications.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Complications.entitlements; sourceTree = "<group>"; };
+		AE647EC97B30451A9055A377 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		B63E9F5091F52991FD66D0A5 /* ShiftModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShiftModels.swift; sourceTree = "<group>"; };
+		B8D6AEC2959F6249FDE9465C /* ShiftStatusHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShiftStatusHeader.swift; sourceTree = "<group>"; };
+		C052C2D9C21EA92BC08A6039 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C42606A443BBD102176C2219 /* ShiftShieldApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShiftShieldApp.swift; sourceTree = "<group>"; };
+		C91539AB4C6306AE64DE2765 /* ShiftShield-Complications.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "ShiftShield-Complications.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		043B71A0686DA302BD9CE897 /* build-core */ = {
+			isa = PBXGroup;
+			children = (
+				43CDE811BC89F9F02A7CD738 /* Assets.xcassets */,
+				5FD427806BE61BD38F008C1D /* ContentView.swift */,
+				12C31DE2A64590B5C34CFC6C /* Info.plist */,
+				7818EBB23C4FD314CA70CFB4 /* ShiftShield.entitlements */,
+				C42606A443BBD102176C2219 /* ShiftShieldApp.swift */,
+				9338D28BFAA43A0EB6B7C4C7 /* Models */,
+				F03C73301842368210504EC6 /* Theme */,
+				EA98F0BE452D6FFFC83A3AFA /* Views */,
+			);
+			path = "build-core";
+			sourceTree = "<group>";
+		};
+		21EBB403052BAC11B1E056F5 = {
+			isa = PBXGroup;
+			children = (
+				043B71A0686DA302BD9CE897 /* build-core */,
+				A62444F994B70CECF8355624 /* build-core-complications */,
+				4877496CB901534B5C250877 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4877496CB901534B5C250877 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1F4B50310A706B44BBCB63B6 /* ShiftShield Watch.app */,
+				C91539AB4C6306AE64DE2765 /* ShiftShield-Complications.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7BCB7F9FDF95653C9ADECF9E /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				AE647EC97B30451A9055A377 /* HomeView.swift */,
+				2AF74BA4319247ACE4957BF5 /* RecentNotesSection.swift */,
+				90A1682AC880E774175EE892 /* RecordButton.swift */,
+				537F8ED161F4E85A0371B236 /* SafetyScoreCard.swift */,
+				B8D6AEC2959F6249FDE9465C /* ShiftStatusHeader.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		9338D28BFAA43A0EB6B7C4C7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B63E9F5091F52991FD66D0A5 /* ShiftModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A62444F994B70CECF8355624 /* build-core-complications */ = {
+			isa = PBXGroup;
+			children = (
+				A093B57E320A2FA9AF37CA9D /* Complications.entitlements */,
+				C052C2D9C21EA92BC08A6039 /* Info.plist */,
+				369880736BD2A9B9A46D8041 /* ReadinessComplication.swift */,
+			);
+			path = "build-core-complications";
+			sourceTree = "<group>";
+		};
+		EA98F0BE452D6FFFC83A3AFA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				537A162A7EB7D7A88B6A17C5 /* SafetyView.swift */,
+				9364162DA6BC7D6670A8BD68 /* SettingsView.swift */,
+				3DF533D3236C2215409D370D /* VoiceNotesView.swift */,
+				7BCB7F9FDF95653C9ADECF9E /* Home */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F03C73301842368210504EC6 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				829DABCD14A119CD86B3461A /* AppColors.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		67525A802D13F7C6A0B46439 /* ShiftShield-Complications */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C845C54AB4E265EFE172A254 /* Build configuration list for PBXNativeTarget "ShiftShield-Complications" */;
+			buildPhases = (
+				EEB44E3FB3ACE7E8791916DF /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ShiftShield-Complications";
+			packageProductDependencies = (
+			);
+			productName = "ShiftShield-Complications";
+			productReference = C91539AB4C6306AE64DE2765 /* ShiftShield-Complications.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		9733E73EB9E6A0DC3AF50BF2 /* ShiftShield Watch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 50DF69D9537E27F2967E2FEB /* Build configuration list for PBXNativeTarget "ShiftShield Watch" */;
+			buildPhases = (
+				1A1BC59489FA5EBB69D04564 /* Sources */,
+				A7874879D64182A5C0CEEF4A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ShiftShield Watch";
+			packageProductDependencies = (
+			);
+			productName = "ShiftShield Watch";
+			productReference = 1F4B50310A706B44BBCB63B6 /* ShiftShield Watch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		76941A229609F0CAAEDFEAE4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 2899FDEF803E198BE2E00D53 /* Build configuration list for PBXProject "ShiftShield Watch" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 21EBB403052BAC11B1E056F5;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9733E73EB9E6A0DC3AF50BF2 /* ShiftShield Watch */,
+				67525A802D13F7C6A0B46439 /* ShiftShield-Complications */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A7874879D64182A5C0CEEF4A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2122264A90EEC62309EAC212 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A1BC59489FA5EBB69D04564 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE1DFEA7F71E48377BBECE61 /* AppColors.swift in Sources */,
+				8C467D0A549C9F6E6AEFC986 /* ContentView.swift in Sources */,
+				6F8CCEDD79F1A201B5AA3A25 /* HomeView.swift in Sources */,
+				4937263E0A4AB8E973901DCC /* RecentNotesSection.swift in Sources */,
+				DBD54748D707723753E3C8E1 /* RecordButton.swift in Sources */,
+				AAF8302CF951AE41BFEC4A05 /* SafetyScoreCard.swift in Sources */,
+				5C1C3CCB34E678936CD83ABD /* SafetyView.swift in Sources */,
+				53E6082147043A403390F077 /* SettingsView.swift in Sources */,
+				9A8F0F97A8C09C377966EAA8 /* ShiftModels.swift in Sources */,
+				597F5D811F107BA15D289302 /* ShiftShieldApp.swift in Sources */,
+				9FD685CBF8BAFCA151C08E8D /* ShiftStatusHeader.swift in Sources */,
+				9AC0884181EF6A109CA7545E /* VoiceNotesView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EEB44E3FB3ACE7E8791916DF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0BD71D9C842A311B4B27D96 /* ReadinessComplication.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0E54BB2474CB19CF7ADC9FB7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "build-core-complications/Complications.entitlements";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = "build-core-complications/Info.plist";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.shiftshield.complications;
+				PRODUCT_NAME = "ShiftShield-Complications";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		16ACDE415ABB4F64AA5CFCA8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "build-core-complications/Complications.entitlements";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = "build-core-complications/Info.plist";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.shiftshield.complications;
+				PRODUCT_NAME = "ShiftShield-Complications";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		3A15DF5DB29593F62D21BE9D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				SDKROOT = watchos;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		4B449F9132B5CD3312EC6B85 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				SDKROOT = watchos;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		9573BC132F329FAA36EFF6C8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "build-core/ShiftShield.entitlements";
+				INFOPLIST_FILE = "build-core/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.shiftshield;
+				PRODUCT_NAME = ShiftShield;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		CC973ED1F4815F48FF4BD4DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "build-core/ShiftShield.entitlements";
+				INFOPLIST_FILE = "build-core/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.shiftshield;
+				PRODUCT_NAME = ShiftShield;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2899FDEF803E198BE2E00D53 /* Build configuration list for PBXProject "ShiftShield Watch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A15DF5DB29593F62D21BE9D /* Debug */,
+				4B449F9132B5CD3312EC6B85 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		50DF69D9537E27F2967E2FEB /* Build configuration list for PBXNativeTarget "ShiftShield Watch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9573BC132F329FAA36EFF6C8 /* Debug */,
+				CC973ED1F4815F48FF4BD4DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C845C54AB4E265EFE172A254 /* Build configuration list for PBXNativeTarget "ShiftShield-Complications" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				16ACDE415ABB4F64AA5CFCA8 /* Debug */,
+				0E54BB2474CB19CF7ADC9FB7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 76941A229609F0CAAEDFEAE4 /* Project object */;
+}
