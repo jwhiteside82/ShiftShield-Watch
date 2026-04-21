@@ -5,7 +5,7 @@ options:
 
 settings:
   base:
-    PRODUCT_BUNDLE_IDENTIFIER: com.example.buildcore
+    PRODUCT_BUNDLE_IDENTIFIER: com.example.shiftshield
     PRODUCT_NAME: build-core
     SWIFT_VERSION: 5.0
     MARKETING_VERSION: 1.0
@@ -24,12 +24,12 @@ targets:
       - path: build-core
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.example.buildcore
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.shiftshield
     entitlements:
       path: build-core/ShiftShield.entitlements
       properties:
         com.apple.security.application-groups:
-          - group.com.example.buildcore
+          - group.com.example.shiftshield
     info:
       path: build-core/Info.plist
       properties:
@@ -58,7 +58,7 @@ targets:
       - path: build-core-complications
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.example.buildcore.complications
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.shiftshield.complications
         PRODUCT_NAME: build-core-complications
         SWIFT_VERSION: 5.0
         MARKETING_VERSION: 1.0
@@ -67,7 +67,7 @@ targets:
       path: build-core-complications/Complications.entitlements
       properties:
         com.apple.security.application-groups:
-          - group.com.example.buildcore
+          - group.com.example.shiftshield
     info:
       path: build-core-complications/Info.plist
       properties:
