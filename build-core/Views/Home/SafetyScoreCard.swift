@@ -12,12 +12,11 @@ struct SafetyScoreCard: View {
 
     var body: some View {
         HStack {
-            let _ = Self.publishScore(score)
             VStack(alignment: .leading, spacing: 2) {
                 Text("Safety Score")
                     .font(.system(size: 10))
                     .foregroundStyle(AppColors.secondaryText)
-                Text("\(score)%")
+                Text(score > 0 ? "\(score)%" : "—")
                     .font(.system(size: 22, weight: .bold, design: .rounded))
                     .foregroundStyle(scoreColor)
             }
@@ -27,6 +26,8 @@ struct SafetyScoreCard: View {
         .padding(10)
         .background(AppColors.cardBackground)
         .clipShape(RoundedRectangle(cornerRadius: 12))
+        .onAppear { publishScore(score) }
+        .onChange(of: score) { _, newVal in publishScore(newVal) }
     }
 
     private var scoreRing: some View {
@@ -44,12 +45,10 @@ struct SafetyScoreCard: View {
         .frame(width: 36, height: 36)
     }
 
-    @discardableResult
-    static func publishScore(_ score: Int) -> Bool {
-        let defaults = UserDefaults(suiteName: "group.com.example.buildcore")
-        defaults?.set(score, forKey: "readinessScore")
+    private func publishScore(_ s: Int) {
+        let defaults = UserDefaults(suiteName: SharedKeys.appGroup)
+        defaults?.set(s, forKey: SharedKeys.safetyScore)
         defaults?.synchronize()
         WidgetCenter.shared.reloadAllTimelines()
-        return true
     }
 }

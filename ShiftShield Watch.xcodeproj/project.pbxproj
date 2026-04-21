@@ -12,6 +12,7 @@
 		53E6082147043A403390F077 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9364162DA6BC7D6670A8BD68 /* SettingsView.swift */; };
 		597F5D811F107BA15D289302 /* ShiftShieldApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C42606A443BBD102176C2219 /* ShiftShieldApp.swift */; };
 		5C1C3CCB34E678936CD83ABD /* SafetyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 537A162A7EB7D7A88B6A17C5 /* SafetyView.swift */; };
+		6EB3227E46EA516102EF3F4F /* SharedDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303B5F00B6271E56B452631B /* SharedDataStore.swift */; };
 		6F8CCEDD79F1A201B5AA3A25 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE647EC97B30451A9055A377 /* HomeView.swift */; };
 		8C467D0A549C9F6E6AEFC986 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FD427806BE61BD38F008C1D /* ContentView.swift */; };
 		9A8F0F97A8C09C377966EAA8 /* ShiftModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B63E9F5091F52991FD66D0A5 /* ShiftModels.swift */; };
@@ -27,6 +28,7 @@
 		12C31DE2A64590B5C34CFC6C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		1F4B50310A706B44BBCB63B6 /* ShiftShield Watch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ShiftShield Watch.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		2AF74BA4319247ACE4957BF5 /* RecentNotesSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentNotesSection.swift; sourceTree = "<group>"; };
+		303B5F00B6271E56B452631B /* SharedDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedDataStore.swift; sourceTree = "<group>"; };
 		369880736BD2A9B9A46D8041 /* ReadinessComplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadinessComplication.swift; sourceTree = "<group>"; };
 		3DF533D3236C2215409D370D /* VoiceNotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceNotesView.swift; sourceTree = "<group>"; };
 		43CDE811BC89F9F02A7CD738 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -95,6 +97,7 @@
 		9338D28BFAA43A0EB6B7C4C7 /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				303B5F00B6271E56B452631B /* SharedDataStore.swift */,
 				B63E9F5091F52991FD66D0A5 /* ShiftModels.swift */,
 			);
 			path = Models;
@@ -220,6 +223,7 @@
 				AAF8302CF951AE41BFEC4A05 /* SafetyScoreCard.swift in Sources */,
 				5C1C3CCB34E678936CD83ABD /* SafetyView.swift in Sources */,
 				53E6082147043A403390F077 /* SettingsView.swift in Sources */,
+				6EB3227E46EA516102EF3F4F /* SharedDataStore.swift in Sources */,
 				9A8F0F97A8C09C377966EAA8 /* ShiftModels.swift in Sources */,
 				597F5D811F107BA15D289302 /* ShiftShieldApp.swift in Sources */,
 				9FD685CBF8BAFCA151C08E8D /* ShiftStatusHeader.swift in Sources */,

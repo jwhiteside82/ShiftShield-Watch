@@ -1,13 +1,17 @@
 import SwiftUI
 
 struct RecentNotesSection: View {
-    private let notes = SampleData.recentNotes
+    let notes: [SharedVoiceNote]
 
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
             sectionHeader
-            ForEach(notes) { note in
-                NoteRow(note: note)
+            if notes.isEmpty {
+                emptyState
+            } else {
+                ForEach(notes.prefix(5)) { note in
+                    NoteRow(note: note)
+                }
             }
         }
     }
@@ -18,10 +22,18 @@ struct RecentNotesSection: View {
             .foregroundStyle(AppColors.secondaryText)
             .padding(.leading, 4)
     }
+
+    private var emptyState: some View {
+        Text("No notes yet — tap Record to start")
+            .font(.system(size: 10))
+            .foregroundStyle(AppColors.secondaryText)
+            .multilineTextAlignment(.center)
+            .padding(.vertical, 8)
+    }
 }
 
 struct NoteRow: View {
-    let note: VoiceNote
+    let note: SharedVoiceNote
 
     var body: some View {
         HStack(spacing: 8) {
@@ -47,15 +59,27 @@ struct NoteRow: View {
                 .font(.system(size: 11, weight: .medium))
                 .foregroundStyle(.white)
                 .lineLimit(1)
-            Text(SampleData.timeAgo(note.date))
+            Text(timeAgo(note.date))
                 .font(.system(size: 9))
                 .foregroundStyle(AppColors.secondaryText)
         }
     }
 
     private var durationLabel: some View {
-        Text(SampleData.durationText(note.duration))
+        Text(durationText(note.duration))
             .font(.system(size: 10, weight: .medium, design: .monospaced))
             .foregroundStyle(AppColors.secondaryText)
+    }
+
+    private func timeAgo(_ date: Date) -> String {
+        let minutes = Int(-date.timeIntervalSinceNow / 60)
+        if minutes < 60 { return "\(minutes)m ago" }
+        return "\(minutes / 60)h ago"
+    }
+
+    private func durationText(_ duration: TimeInterval) -> String {
+        let s = Int(duration)
+        if s < 60 { return "\(s)s" }
+        return "\(s/60)m \(s%60)s"
     }
 }

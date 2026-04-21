@@ -1,6 +1,7 @@
 import SwiftUI
 
 struct ContentView: View {
+    @EnvironmentObject var store: SharedDataStore
     @State private var selectedTab = 0
 
     var body: some View {

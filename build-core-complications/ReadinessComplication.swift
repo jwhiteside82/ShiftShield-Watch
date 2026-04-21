@@ -56,7 +56,7 @@ struct ReadinessProvider: TimelineProvider {
     }
 
     private func loadScore() -> Int {
-        UserDefaults(suiteName: "group.com.example.buildcore")?.integer(forKey: "readinessScore") ?? 92
+        UserDefaults(suiteName: "group.com.example.shiftshield")?.integer(forKey: "safetyScore") ?? 92
     }
 }
 

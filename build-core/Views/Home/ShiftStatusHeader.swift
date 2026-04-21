@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct ShiftStatusHeader: View {
-    let shift: ShiftInfo
+    let shift: SharedShiftInfo
 
     var body: some View {
         VStack(spacing: 4) {
@@ -34,8 +34,14 @@ struct ShiftStatusHeader: View {
     }
 
     private var elapsedText: some View {
-        Text(String(format: "%.1fh elapsed", shift.elapsedHours))
-            .font(.system(size: 11))
-            .foregroundStyle(AppColors.secondaryText)
+        Group {
+            if shift.isActive {
+                Text(String(format: "%.1fh elapsed", shift.elapsedHours))
+            } else {
+                Text("Tap iPhone app to start shift")
+            }
+        }
+        .font(.system(size: 11))
+        .foregroundStyle(AppColors.secondaryText)
     }
 }
