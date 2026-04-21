@@ -46,9 +46,8 @@ struct SafetyScoreCard: View {
     }
 
     private func publishScore(_ s: Int) {
-        let defaults = UserDefaults(suiteName: SharedKeys.appGroup)
-        defaults?.set(s, forKey: SharedKeys.safetyScore)
-        defaults?.synchronize()
+        UserDefaults.standard.set(s, forKey: SharedKeys.safetyScore)
+        UserDefaults.standard.synchronize()
         WidgetCenter.shared.reloadAllTimelines()
     }
 }

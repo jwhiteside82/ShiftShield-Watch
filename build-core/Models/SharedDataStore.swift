@@ -61,7 +61,7 @@ final class SharedDataStore: NSObject, ObservableObject {
     @Published var isPhoneReachable = false
     @Published var lastSync: Date? = nil
 
-    private let defaults = UserDefaults(suiteName: SharedKeys.appGroup)
+    private let defaults: UserDefaults = UserDefaults.standard
 
     override private init() {
         super.init()
@@ -71,20 +71,20 @@ final class SharedDataStore: NSObject, ObservableObject {
 
     // MARK: - Persistence
     func loadFromDefaults() {
-        let isActive  = defaults?.bool(forKey: SharedKeys.isOnShift) ?? false
-        let location  = defaults?.string(forKey: SharedKeys.shiftLocation) ?? "Not on shift"
-        let start     = defaults?.object(forKey: SharedKeys.shiftStart) as? Date ?? Date()
-        let score     = defaults?.integer(forKey: SharedKeys.safetyScore) ?? 0
+        let isActive  = defaults.bool(forKey: SharedKeys.isOnShift)
+        let location  = defaults.string(forKey: SharedKeys.shiftLocation) ?? "Not on shift"
+        let start     = defaults.object(forKey: SharedKeys.shiftStart) as? Date ?? Date()
+        let score     = defaults.integer(forKey: SharedKeys.safetyScore)
         shift = SharedShiftInfo(isActive: isActive, location: location,
                                 startTime: start, safetyScore: score)
 
-        if let data = defaults?.data(forKey: SharedKeys.voiceNotes),
+        if let data = defaults.data(forKey: SharedKeys.voiceNotes),
            let decoded = try? JSONDecoder().decode([SharedVoiceNote].self, from: data) {
             voiceNotes = decoded
         } else {
             voiceNotes = SampleData.seedNotes
         }
-        lastSync = defaults?.object(forKey: SharedKeys.lastSync) as? Date
+        lastSync = defaults.object(forKey: SharedKeys.lastSync) as? Date
     }
 
     func saveNote(_ note: SharedVoiceNote) {
@@ -95,16 +95,16 @@ final class SharedDataStore: NSObject, ObservableObject {
 
     private func persistNotes() {
         if let data = try? JSONEncoder().encode(voiceNotes) {
-            defaults?.set(data, forKey: SharedKeys.voiceNotes)
+            defaults.set(data, forKey: SharedKeys.voiceNotes)
         }
-        defaults?.set(shift.safetyScore, forKey: SharedKeys.safetyScore)
-        defaults?.synchronize()
+        defaults.set(shift.safetyScore, forKey: SharedKeys.safetyScore)
+        defaults.synchronize()
     }
 
     func updateSafetyScore(_ score: Int) {
         shift.safetyScore = score
-        defaults?.set(score, forKey: SharedKeys.safetyScore)
-        defaults?.synchronize()
+        defaults.set(score, forKey: SharedKeys.safetyScore)
+        defaults.synchronize()
     }
 
     // MARK: - WatchConnectivity
@@ -124,28 +124,28 @@ final class SharedDataStore: NSObject, ObservableObject {
     private func applyContext(_ context: [String: Any]) {
         if let isActive = context[SharedKeys.isOnShift] as? Bool {
             shift.isActive = isActive
-            defaults?.set(isActive, forKey: SharedKeys.isOnShift)
+            defaults.set(isActive, forKey: SharedKeys.isOnShift)
         }
         if let location = context[SharedKeys.shiftLocation] as? String {
             shift.location = location
-            defaults?.set(location, forKey: SharedKeys.shiftLocation)
+            defaults.set(location, forKey: SharedKeys.shiftLocation)
         }
         if let ts = context[SharedKeys.shiftStart] as? TimeInterval {
             shift.startTime = Date(timeIntervalSince1970: ts)
-            defaults?.set(shift.startTime, forKey: SharedKeys.shiftStart)
+            defaults.set(shift.startTime, forKey: SharedKeys.shiftStart)
         }
         if let score = context[SharedKeys.safetyScore] as? Int {
             shift.safetyScore = score
-            defaults?.set(score, forKey: SharedKeys.safetyScore)
+            defaults.set(score, forKey: SharedKeys.safetyScore)
         }
         if let notesData = context[SharedKeys.voiceNotes] as? Data,
            let notes = try? JSONDecoder().decode([SharedVoiceNote].self, from: notesData) {
             voiceNotes = notes
-            defaults?.set(notesData, forKey: SharedKeys.voiceNotes)
+            defaults.set(notesData, forKey: SharedKeys.voiceNotes)
         }
         lastSync = Date()
-        defaults?.set(lastSync, forKey: SharedKeys.lastSync)
-        defaults?.synchronize()
+        defaults.set(lastSync, forKey: SharedKeys.lastSync)
+        defaults.synchronize()
     }
 }
 
