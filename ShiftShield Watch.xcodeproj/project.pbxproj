@@ -7,7 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		2122264A90EEC62309EAC212 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 43CDE811BC89F9F02A7CD738 /* Assets.xcassets */; };
 		4937263E0A4AB8E973901DCC /* RecentNotesSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AF74BA4319247ACE4957BF5 /* RecentNotesSection.swift */; };
 		53E6082147043A403390F077 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9364162DA6BC7D6670A8BD68 /* SettingsView.swift */; };
 		597F5D811F107BA15D289302 /* ShiftShieldApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C42606A443BBD102176C2219 /* ShiftShieldApp.swift */; };
@@ -21,7 +20,9 @@
 		AAF8302CF951AE41BFEC4A05 /* SafetyScoreCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 537F8ED161F4E85A0371B236 /* SafetyScoreCard.swift */; };
 		B0BD71D9C842A311B4B27D96 /* ReadinessComplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = 369880736BD2A9B9A46D8041 /* ReadinessComplication.swift */; };
 		BE1DFEA7F71E48377BBECE61 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 829DABCD14A119CD86B3461A /* AppColors.swift */; };
+		C938468ADED1BD4520B41AE5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DDC75A71F2E394854F7CE4AA /* Assets.xcassets */; };
 		DBD54748D707723753E3C8E1 /* RecordButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90A1682AC880E774175EE892 /* RecordButton.swift */; };
+		F73367DBA5E5B84EDFF9A9F1 /* AccentColor.colorset in Resources */ = {isa = PBXBuildFile; fileRef = 4DBECBB64807E076D3D21322 /* AccentColor.colorset */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -31,7 +32,7 @@
 		303B5F00B6271E56B452631B /* SharedDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedDataStore.swift; sourceTree = "<group>"; };
 		369880736BD2A9B9A46D8041 /* ReadinessComplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadinessComplication.swift; sourceTree = "<group>"; };
 		3DF533D3236C2215409D370D /* VoiceNotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceNotesView.swift; sourceTree = "<group>"; };
-		43CDE811BC89F9F02A7CD738 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4DBECBB64807E076D3D21322 /* AccentColor.colorset */ = {isa = PBXFileReference; path = AccentColor.colorset; sourceTree = "<group>"; };
 		537A162A7EB7D7A88B6A17C5 /* SafetyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyView.swift; sourceTree = "<group>"; };
 		537F8ED161F4E85A0371B236 /* SafetyScoreCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyScoreCard.swift; sourceTree = "<group>"; };
 		5FD427806BE61BD38F008C1D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -46,13 +47,13 @@
 		C052C2D9C21EA92BC08A6039 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		C42606A443BBD102176C2219 /* ShiftShieldApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShiftShieldApp.swift; sourceTree = "<group>"; };
 		C91539AB4C6306AE64DE2765 /* ShiftShield-Complications.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "ShiftShield-Complications.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDC75A71F2E394854F7CE4AA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
 		043B71A0686DA302BD9CE897 /* build-core */ = {
 			isa = PBXGroup;
 			children = (
-				43CDE811BC89F9F02A7CD738 /* Assets.xcassets */,
 				5FD427806BE61BD38F008C1D /* ContentView.swift */,
 				12C31DE2A64590B5C34CFC6C /* Info.plist */,
 				7818EBB23C4FD314CA70CFB4 /* ShiftShield.entitlements */,
@@ -67,6 +68,8 @@
 		21EBB403052BAC11B1E056F5 = {
 			isa = PBXGroup;
 			children = (
+				DDC75A71F2E394854F7CE4AA /* Assets.xcassets */,
+				5AB93C93DC396E1CEB9CD260 /* Assets.xcassets */,
 				043B71A0686DA302BD9CE897 /* build-core */,
 				A62444F994B70CECF8355624 /* build-core-complications */,
 				4877496CB901534B5C250877 /* Products */,
@@ -80,6 +83,15 @@
 				C91539AB4C6306AE64DE2765 /* ShiftShield-Complications.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		5AB93C93DC396E1CEB9CD260 /* Assets.xcassets */ = {
+			isa = PBXGroup;
+			children = (
+				4DBECBB64807E076D3D21322 /* AccentColor.colorset */,
+			);
+			name = Assets.xcassets;
+			path = "build-core/Assets.xcassets";
 			sourceTree = "<group>";
 		};
 		7BCB7F9FDF95653C9ADECF9E /* Home */ = {
@@ -204,7 +216,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2122264A90EEC62309EAC212 /* Assets.xcassets in Resources */,
+				F73367DBA5E5B84EDFF9A9F1 /* AccentColor.colorset in Resources */,
+				C938468ADED1BD4520B41AE5 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

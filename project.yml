@@ -19,6 +19,12 @@ targets:
     deploymentTarget: '10.0'
     sources:
       - path: build-core
+        excludes:
+          - "Assets.xcassets"
+      - path: build-core/Assets.xcassets/AccentColor.colorset
+        type: asset
+      - path: Assets.xcassets
+        type: asset
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.example.shiftshield
