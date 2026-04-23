@@ -22,7 +22,6 @@
 		BE1DFEA7F71E48377BBECE61 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 829DABCD14A119CD86B3461A /* AppColors.swift */; };
 		C938468ADED1BD4520B41AE5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DDC75A71F2E394854F7CE4AA /* Assets.xcassets */; };
 		DBD54748D707723753E3C8E1 /* RecordButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90A1682AC880E774175EE892 /* RecordButton.swift */; };
-		F73367DBA5E5B84EDFF9A9F1 /* AccentColor.colorset in Resources */ = {isa = PBXBuildFile; fileRef = 4DBECBB64807E076D3D21322 /* AccentColor.colorset */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -32,7 +31,6 @@
 		303B5F00B6271E56B452631B /* SharedDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedDataStore.swift; sourceTree = "<group>"; };
 		369880736BD2A9B9A46D8041 /* ReadinessComplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadinessComplication.swift; sourceTree = "<group>"; };
 		3DF533D3236C2215409D370D /* VoiceNotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceNotesView.swift; sourceTree = "<group>"; };
-		4DBECBB64807E076D3D21322 /* AccentColor.colorset */ = {isa = PBXFileReference; path = AccentColor.colorset; sourceTree = "<group>"; };
 		537A162A7EB7D7A88B6A17C5 /* SafetyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyView.swift; sourceTree = "<group>"; };
 		537F8ED161F4E85A0371B236 /* SafetyScoreCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyScoreCard.swift; sourceTree = "<group>"; };
 		5FD427806BE61BD38F008C1D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -69,7 +67,6 @@
 			isa = PBXGroup;
 			children = (
 				DDC75A71F2E394854F7CE4AA /* Assets.xcassets */,
-				5AB93C93DC396E1CEB9CD260 /* Assets.xcassets */,
 				043B71A0686DA302BD9CE897 /* build-core */,
 				A62444F994B70CECF8355624 /* build-core-complications */,
 				4877496CB901534B5C250877 /* Products */,
@@ -83,15 +80,6 @@
 				C91539AB4C6306AE64DE2765 /* ShiftShield-Complications.appex */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		5AB93C93DC396E1CEB9CD260 /* Assets.xcassets */ = {
-			isa = PBXGroup;
-			children = (
-				4DBECBB64807E076D3D21322 /* AccentColor.colorset */,
-			);
-			name = Assets.xcassets;
-			path = "build-core/Assets.xcassets";
 			sourceTree = "<group>";
 		};
 		7BCB7F9FDF95653C9ADECF9E /* Home */ = {
@@ -216,7 +204,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F73367DBA5E5B84EDFF9A9F1 /* AccentColor.colorset in Resources */,
 				C938468ADED1BD4520B41AE5 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

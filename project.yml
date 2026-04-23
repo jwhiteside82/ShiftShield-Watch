@@ -20,9 +20,7 @@ targets:
     sources:
       - path: build-core
         excludes:
-          - "Assets.xcassets"
-      - path: build-core/Assets.xcassets/AccentColor.colorset
-        type: asset
+          - "Assets.xcassets/**"
       - path: Assets.xcassets
         type: asset
     settings:

@@ -43,18 +43,6 @@
       "subtype" : "49mm"
     },
     {
-      "filename" : "AppIcon.png",
-      "idiom" : "watch",
-      "role" : "companionSettings",
-      "scale" : "2x"
-    },
-    {
-      "filename" : "AppIcon.png",
-      "idiom" : "watch",
-      "role" : "companionSettings",
-      "scale" : "3x"
-    },
-    {
       "filename" : "AppIcon1024.png",
       "idiom" : "watch-marketing",
       "scale" : "1x"
