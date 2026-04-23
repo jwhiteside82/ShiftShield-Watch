@@ -3,9 +3,61 @@
     {
       "filename" : "AppIcon.png",
       "idiom" : "watch",
-      "platform" : "watchOS",
-      "size" : "1024x1024",
+      "role" : "appLauncher",
+      "scale" : "2x",
+      "subtype" : "38mm"
+    },
+    {
+      "filename" : "AppIcon.png",
+      "idiom" : "watch",
+      "role" : "appLauncher",
+      "scale" : "2x",
+      "subtype" : "40mm"
+    },
+    {
+      "filename" : "AppIcon.png",
+      "idiom" : "watch",
+      "role" : "appLauncher",
+      "scale" : "2x",
+      "subtype" : "41mm"
+    },
+    {
+      "filename" : "AppIcon.png",
+      "idiom" : "watch",
+      "role" : "appLauncher",
+      "scale" : "2x",
+      "subtype" : "44mm"
+    },
+    {
+      "filename" : "AppIcon.png",
+      "idiom" : "watch",
+      "role" : "appLauncher",
+      "scale" : "2x",
+      "subtype" : "45mm"
+    },
+    {
+      "filename" : "AppIcon.png",
+      "idiom" : "watch",
+      "role" : "appLauncher",
+      "scale" : "2x",
+      "subtype" : "49mm"
+    },
+    {
+      "filename" : "AppIcon.png",
+      "idiom" : "watch",
+      "role" : "companionSettings",
       "scale" : "2x"
+    },
+    {
+      "filename" : "AppIcon.png",
+      "idiom" : "watch",
+      "role" : "companionSettings",
+      "scale" : "3x"
+    },
+    {
+      "filename" : "AppIcon1024.png",
+      "idiom" : "watch-marketing",
+      "scale" : "1x"
     }
   ],
   "info" : {
